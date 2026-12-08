@@ -21,6 +21,13 @@ If this is useful, star the repo — it is how others find it.
 > `replayproof` is reserved for the v0.2 release. If the repo is not yet public, see the
 > **Install** section below for the offline install path that requires no network access.
 
+## Read more
+
+Two write-ups on the thinking behind this gate:
+
+- [Agentic Evals](https://medium.com/@annas.mazhar10/agentic-evals-d2583620a5a6) — why a 10/10 green run is a 72% system, and how the Wilson lower bound changes the release decision.
+- [A sane post amid the AI trading frenzy](https://medium.com/@annas.mazhar10/a-sane-post-amid-the-ai-trading-frenzy-fbc71e7f5c82) — the same `n >= 30` floor applied to a live trading system that refused to trade for 35 days.
+
 ## What problem this solves
 
 Agent behaviour is software behaviour: it should be recorded, replayed, asserted, and
